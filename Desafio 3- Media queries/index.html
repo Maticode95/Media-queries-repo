@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Productos</title>
+  <link rel="stylesheet" href="assets/css/syle.css">
+  <!-- Font Awesome para íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Menú de navegación -->
+    <nav class="menu">
+      <div class="logo">MiTienda</div>
+      <button class="hamburguesa" aria-label="Abrir menú">
+        <svg xmlns="http://www.w3.org/2000/svg" height="32" width="32" viewBox="0 0 24 24" fill="none" stroke="#eaeaea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+      <ul class="menu-links">
+        <li>Inicio</li>
+        <li>Catálogo</li>
+        <li>Ofertas</li>
+        <li>Contacto</li>
+      </ul>
+    </nav>
+
+    <!-- Filtros -->
+    <section class="filtros">
+      <label for="ordenar">Ordenar por:</label>
+      <select id="ordenar">
+        <option value="precio">Precio</option>
+        <option value="nombre">Nombre</option>
+      </select>
+    </section>
+
+    <!-- Sección principal -->
+    <main class="productos">
+      <div class="producto">
+        <img src="assets/img/compuhp.jpeg" alt="Producto 1">
+        <p>Producto 1</p>
+        <button>Ver más</button>
+      </div>
+      <div class="producto">
+        <img src="assets/img/pc.jpeg" alt="Producto 2">
+        <p>Producto 2</p>
+        <button>Ver más</button>
+      </div>
+      <div class="producto">
+        <img src="assets/img/pcmodelo.jpeg" alt="Producto 3">
+        <p>Producto 3</p>
+        <button>Ver más</button>
+      </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      </div>
+      <p>Todos los derechos reservados</p>
+    </footer>
+  </div>
+</body>
+</html>
